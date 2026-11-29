@@ -1,0 +1,18 @@
+{
+  "difference_high_minus_low_days": 0.2483215052028404,
+  "ci95_low": 0.07682992998635146,
+  "ci95_high": 0.41827931165091353,
+  "bootstrap_draws": 500,
+  "valid_strata": 30,
+  "covered_categories": 15,
+  "covered_capture_dates": 4,
+  "question": "Q3: Delivery lead times and within-category/date price terciles",
+  "product_day_rows": 9265,
+  "eligible_rows": 6220,
+  "analyzed_rows": 5840,
+  "missing_delivery_rows": 2987,
+  "missing_discounted_price_rows": 449,
+  "leadtime_upper_bound_days": 45,
+  "comparison_scope": "within product category and collection day",
+  "delivery_days_definition": "delivery_date minus collection_day, in calendar days"
+}

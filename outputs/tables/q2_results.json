@@ -1,0 +1,40 @@
+{
+  "question": "Q2: Do cents-ending patterns differ by category after considering price tier?",
+  "eligible_unique_products": 8394,
+  "cent_ending_counts": {
+    ".99": 3821,
+    "Other": 2932,
+    ".00": 1179,
+    ".95": 462
+  },
+  "chi_square_category_ending": 574.9102619289008,
+  "chi_square_p": 9.468870928925926e-95,
+  "dof": 42,
+  "within_tier_tests": [
+    {
+      "tier": "(199.0, 5449.0]",
+      "n": 2081,
+      "chi_square": 251.81992472569482,
+      "p_value": 1.0172829075484595e-31
+    },
+    {
+      "tier": "(2.1590000000000003, 27.862]",
+      "n": 2099,
+      "chi_square": 264.3641812714668,
+      "p_value": 5.034410078371628e-34
+    },
+    {
+      "tier": "(27.862, 79.0]",
+      "n": 2105,
+      "chi_square": 145.1263628654938,
+      "p_value": 2.8279066289663556e-13
+    },
+    {
+      "tier": "(79.0, 199.0]",
+      "n": 2109,
+      "chi_square": 107.42468642870554,
+      "p_value": 1.2125549594877532e-07
+    }
+  ],
+  "caution": "No inference about seller intention or causal conversion outcomes."
+}

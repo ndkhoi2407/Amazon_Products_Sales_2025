@@ -1,0 +1,25 @@
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Local tools
+.miktx/
+.vscode/
+
+# Dataset files
+data/raw/*.csv
+data/processed/*.csv
+
+# Generated outputs
+outputs/robustness_q3/
+
+# MyST and Jupyter Book build
+_build/
+_build_amazon_book/
+node_modules/

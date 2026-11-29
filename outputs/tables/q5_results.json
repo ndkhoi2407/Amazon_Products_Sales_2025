@@ -1,0 +1,19 @@
+{
+  "question": "Q5: Effect of repeated product captures on descriptive market statistics",
+  "source_rows": 42675,
+  "product_day_rows": 9265,
+  "product_count": 8819,
+  "row_level_valid_prices": 40613,
+  "product_level_valid_prices": 8394,
+  "mean_price_all_valid_rows": 243.2272892916061,
+  "mean_price_one_row_per_product": 206.4126661901358,
+  "median_price_all_valid_rows": 84.99,
+  "median_price_one_row_per_product": 79.0,
+  "mean_gap_on_common_product_set": 36.82262744951848,
+  "cluster_bootstrap_ci95_on_common_product_set": [
+    -10.34678494174556,
+    87.25450632664207
+  ],
+  "bootstrap_draws": 500,
+  "id_fallback_caveat": "title-hash product IDs are not verified ASINs"
+}

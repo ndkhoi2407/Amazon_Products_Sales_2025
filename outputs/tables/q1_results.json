@@ -1,0 +1,17 @@
+{
+  "question": "Q1: Is the published cleaned-price missingness associated with category/day?",
+  "robustness_unique_products": 8819,
+  "robustness_missing_products": 425,
+  "robustness_cramers_v_unique_products": 0.17204469862849062,
+  "note_on_independence": "Chi-square on repeated rows treats correlated captures as independent; compare one-row-per-product V.",
+  "source_rows": 42675,
+  "missing_cleaned_price_rows": 2062,
+  "missing_raw_current_price_rows": 11749,
+  "chi_square_category_missing": 2216.9647241096077,
+  "chi_square_p": 0.0,
+  "dof": 14,
+  "cramers_v": 0.2279253479627212,
+  "category_count": 15,
+  "days": 6,
+  "caution": "The cleaned file is a published derivative. Missingness pattern does not identify its mechanism."
+}

@@ -1,0 +1,16 @@
+product_category,n,errors,error_rate
+Cameras,143,1,0.006993006993006993
+Chargers & Cables,88,7,0.07954545454545454
+Gaming,36,0,0.0
+Headphones,31,0,0.0
+Laptops,405,13,0.03209876543209877
+Networking,35,5,0.14285714285714285
+Other Electronics,406,2,0.0049261083743842365
+Phones,288,11,0.03819444444444445
+Power & Batteries,84,0,0.0
+Printers & Scanners,25,0,0.0
+Smart Home,14,0,0.0
+Speakers,49,3,0.061224489795918366
+Storage,37,0,0.0
+TV & Display,106,2,0.018867924528301886
+Wearables,17,0,0.0

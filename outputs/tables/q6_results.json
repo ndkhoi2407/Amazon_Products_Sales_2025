@@ -1,0 +1,180 @@
+{
+  "question": "Q6: Predict coupon presence from pre-coupon listing attributes",
+  "unique_products": 8819,
+  "coupon_products": 164,
+  "train_products": 7055,
+  "test_products": 1764,
+  "train_coupon_count": 124,
+  "test_coupon_count": 40,
+  "groups_overlap": 0,
+  "cv_criterion": "average_precision",
+  "selection_based_on_train_cv": [
+    {
+      "model": "LogisticRegression",
+      "cv_ap": 0.23624262223120895,
+      "parameters": {
+        "model__C": 1.0
+      }
+    },
+    {
+      "model": "RandomForest",
+      "cv_ap": 0.25121105787263914,
+      "parameters": {
+        "model__max_depth": 14
+      }
+    }
+  ],
+  "selected_model": "RandomForest",
+  "held_out_test_metrics": {
+    "Majority/Prior baseline": {
+      "average_precision": 0.022675736961451247,
+      "f1_at_threshold_0_5": 0.0,
+      "balanced_accuracy_at_0_5": 0.5,
+      "confusion_matrix_0_5": [
+        [
+          1724,
+          0
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "positive_prediction_count": 0
+    },
+    "LogisticRegression": {
+      "average_precision": 0.24008033732531936,
+      "f1_at_threshold_0_5": 0.2,
+      "balanced_accuracy_at_0_5": 0.6896171693735499,
+      "confusion_matrix_0_5": [
+        [
+          1602,
+          122
+        ],
+        [
+          22,
+          18
+        ]
+      ],
+      "positive_prediction_count": 140
+    },
+    "RandomForest": {
+      "average_precision": 0.26595075442934907,
+      "f1_at_threshold_0_5": 0.37142857142857144,
+      "balanced_accuracy_at_0_5": 0.6575696055684455,
+      "confusion_matrix_0_5": [
+        [
+          1707,
+          17
+        ],
+        [
+          27,
+          13
+        ]
+      ],
+      "positive_prediction_count": 30
+    }
+  },
+  "fixed_classification_threshold": 0.5,
+  "review_budget_results": [
+    {
+      "model": "Majority/Prior baseline",
+      "review_budget": 50,
+      "found_coupons": 1,
+      "precision_at_k": 0.02,
+      "recall_at_k": 0.025,
+      "lift_vs_prevalence": 0.882
+    },
+    {
+      "model": "Majority/Prior baseline",
+      "review_budget": 100,
+      "found_coupons": 2,
+      "precision_at_k": 0.02,
+      "recall_at_k": 0.05,
+      "lift_vs_prevalence": 0.882
+    },
+    {
+      "model": "Majority/Prior baseline",
+      "review_budget": 200,
+      "found_coupons": 6,
+      "precision_at_k": 0.03,
+      "recall_at_k": 0.15,
+      "lift_vs_prevalence": 1.323
+    },
+    {
+      "model": "LogisticRegression",
+      "review_budget": 50,
+      "found_coupons": 17,
+      "precision_at_k": 0.34,
+      "recall_at_k": 0.425,
+      "lift_vs_prevalence": 14.994000000000002
+    },
+    {
+      "model": "LogisticRegression",
+      "review_budget": 100,
+      "found_coupons": 17,
+      "precision_at_k": 0.17,
+      "recall_at_k": 0.425,
+      "lift_vs_prevalence": 7.497000000000001
+    },
+    {
+      "model": "LogisticRegression",
+      "review_budget": 200,
+      "found_coupons": 24,
+      "precision_at_k": 0.12,
+      "recall_at_k": 0.6,
+      "lift_vs_prevalence": 5.292
+    },
+    {
+      "model": "RandomForest",
+      "review_budget": 50,
+      "found_coupons": 16,
+      "precision_at_k": 0.32,
+      "recall_at_k": 0.4,
+      "lift_vs_prevalence": 14.112
+    },
+    {
+      "model": "RandomForest",
+      "review_budget": 100,
+      "found_coupons": 19,
+      "precision_at_k": 0.19,
+      "recall_at_k": 0.475,
+      "lift_vs_prevalence": 8.379
+    },
+    {
+      "model": "RandomForest",
+      "review_budget": 200,
+      "found_coupons": 23,
+      "precision_at_k": 0.115,
+      "recall_at_k": 0.575,
+      "lift_vs_prevalence": 5.0715
+    }
+  ],
+  "software": {
+    "scikit_learn": "1.8.0",
+    "numpy": "2.5.4",
+    "pandas": "2.3.3"
+  },
+  "features_used": [
+    "product_title",
+    "product_category",
+    "is_sponsored",
+    "product_rating",
+    "total_reviews"
+  ],
+  "excluded_potential_leakage_columns": [
+    "has_coupon",
+    "discount_percentage",
+    "discounted_price",
+    "original_price",
+    "purchased_last_month",
+    "product_id",
+    "product_page_url",
+    "data_collected_at",
+    "delivery_date",
+    "is_best_seller",
+    "sustainability_tags",
+    "buy_box_availability"
+  ],
+  "caution": "Product-group split. Dataset is observational and labels are rare; scores may not generalize to all Amazon listings."
+}

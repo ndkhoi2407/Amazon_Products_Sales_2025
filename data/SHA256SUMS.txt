@@ -1,0 +1,2 @@
+d1d850a890a35102a63aef2639b76ed94a2ec4ffb38535e27b572b4d570cc356  data/raw/amazon_products_sales_data_cleaned.csv
+9145668f9e561b5b0c8b117a79489c811762dc89c6d5188e94cc767a9f48a2c5  data/raw/amazon_products_sales_data_uncleaned.csv

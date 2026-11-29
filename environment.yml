@@ -1,0 +1,17 @@
+name: csc17104-amazon-team
+channels:
+  - conda-forge
+dependencies:
+  - python=3.13
+  - numpy
+  - pandas
+  - matplotlib
+  - scipy
+  - scikit-learn
+  - jupyterlab
+  - nbclient
+  - ipykernel
+  - nbformat
+  - pip
+  - pip:
+      - python-pptx>=0.6.23

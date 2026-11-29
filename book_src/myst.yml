@@ -1,0 +1,59 @@
+﻿version: 1
+project:
+  title: Amazon Products Sales 2025 - Nhóm 19
+  description: Đồ án cuối kỳ CSC17104 - Lập trình cho Khoa học dữ liệu
+  github: https://github.com/ndkhoi2407/Amazon_Products_Sales_2025
+
+  toc:
+    - file: index.md
+      title: Giới thiệu đồ án
+
+    - title: Thu thập và xử lý dữ liệu
+      children:
+        - file: dataset.md
+          title: Nguồn dữ liệu
+        - file: exploration.ipynb
+          title: Khám phá dữ liệu
+        - file: preprocessing.ipynb
+          title: Tiền xử lý dữ liệu
+
+    - title: Tôn Thất Việt Khoa
+      children:
+        - file: member1_q1.ipynb
+          title: Q1 - Phân tích tình trạng thiếu giá bán
+        - file: member1_q2.ipynb
+          title: Q2 - Phân tích phân bố đuôi giá
+
+    - title: Thiều Quang
+      children:
+        - file: member2_q3.ipynb
+          title: Q3 - Phân tích thời gian giao hàng
+        - file: member2_q4.ipynb
+          title: Q4 - Phân tích nhãn môi trường
+
+    - title: Nguyễn Đăng Khôi
+      children:
+        - file: member3_q5.ipynb
+          title: Q5 - Ảnh hưởng của bản ghi trùng lặp
+        - file: member3_q6.ipynb
+          title: Q6 - Machine Learning dự đoán coupon
+
+    - title: Kết quả và tổng kết
+      children:
+        - file: decision.md
+          title: Giá trị thực tế
+        - file: methodology.md
+          title: Phương pháp nghiên cứu
+        - file: summary.md
+          title: Tổng kết đồ án
+
+  exclude:
+    - guide.md
+    - README_BOOK_SOURCE.md
+
+site:
+  template: book-theme
+  title: Amazon Products Sales 2025
+  options:
+    logo_text: CSC17104 | Nhóm 19
+    outline_maxdepth: 3

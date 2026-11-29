@@ -1,0 +1,53 @@
+{
+  "n": 9265,
+  "any_label_count": 807,
+  "environmental_count": 347,
+  "ambiguous_count": 66,
+  "any_label_rate": 0.08710199676200756,
+  "environmental_rate": 0.037452779276848355,
+  "ambiguous_rate": 0.0071235833783054505,
+  "percentage_point_gap": 4.96492174851592,
+  "any_label_wilson95": [
+    0.08152982937181255,
+    0.09301642676444508
+  ],
+  "environmental_wilson95": [
+    0.03377431998461525,
+    0.04151465679539576
+  ],
+  "question": "Q4: Broad label counts versus strict environmental text",
+  "sensitivity_latest_snapshot_per_product": {
+    "n": 8819,
+    "any_label_count": 770,
+    "environmental_count": 332,
+    "ambiguous_count": 66,
+    "any_label_rate": 0.08731148656310239,
+    "environmental_rate": 0.037645991609025965,
+    "ambiguous_rate": 0.007483841705408776,
+    "percentage_point_gap": 4.966549495407643,
+    "any_label_wilson95": [
+      0.08159798269704557,
+      0.09338437219414958
+    ],
+    "environmental_wilson95": [
+      0.03387048872975324,
+      0.04182412648355852
+    ]
+  },
+  "percentage_point_gap_cluster_bootstrap95": [
+    4.544424020637968,
+    5.4333850192589335
+  ],
+  "strict_environmental_terms": [
+    "carbon impact",
+    "energy efficiency",
+    "forestry practices",
+    "safer chemicals",
+    "recycled materials"
+  ],
+  "ambiguous_terms": [
+    "manufacturing practices",
+    "sustainability certification"
+  ],
+  "warning": "Text label does not verify the underlying certification or true impact."
+}
