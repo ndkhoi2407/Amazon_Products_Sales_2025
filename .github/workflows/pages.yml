@@ -39,6 +39,9 @@ jobs:
           BASE_URL: /Amazon_Products_Sales_2025
         run: myst build --html
 
+      - name: Verify HTML
+        run: test -f book_src/_build/html/index.html
+
       - name: Upload website
         uses: actions/upload-pages-artifact@v3
         with:
