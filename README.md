@@ -1,7 +1,15 @@
-# Báo cáo dự án phân tích dữ liệu sản phẩm Amazon
+﻿# Báo cáo dự án phân tích dữ liệu sản phẩm Amazon
 
 **Môn học:** CSC17104 – Lập trình cho Khoa học dữ liệu  
 **Đơn vị:** Trường Đại học Khoa học Tự nhiên, Đại học Quốc gia Thành phố Hồ Chí Minh
+
+
+## Website báo cáo trực tuyến
+
+- **Jupyter Book + MyST:** [Xem báo cáo trực tuyến](https://ndkhoi2407.github.io/Amazon_Products_Sales_2025/)
+- **GitHub Repository:** [Amazon Products Sales 2025](https://github.com/ndkhoi2407/Amazon_Products_Sales_2025)
+
+Báo cáo gồm 13 trang, bao gồm giới thiệu, nguồn dữ liệu, khám phá dữ liệu, tiền xử lý, Q1-Q6, phương pháp nghiên cứu, giá trị thực tế và tổng kết.
 
 ## Thành viên thực hiện
 
@@ -141,3 +149,10 @@ Hướng dẫn dựng lại báo cáo MyST được trình bày trong BUILD_MYST
 
 Sự khác biệt được đối chiếu theo câu hỏi và phạm vi phân tích; không tự động chứng minh mã nguồn độc lập.
 <!-- SOURCE_AUDIT_2026_END -->
+
+
+### Lưu ý về lưu trữ dữ liệu
+
+Các tệp CSV trong `data/raw/` và `data/processed/` không được commit lên GitHub nhằm giảm dung lượng repository và tuân thủ yêu cầu đồ án. Người dùng cần tải dữ liệu từ nguồn Kaggle đã cung cấp và đặt vào đúng thư mục trước khi chạy lại phân tích.
+
+Website MyST sử dụng kết quả và biểu đồ đã lưu trong notebook nên không yêu cầu tải dữ liệu CSV để đọc báo cáo.
