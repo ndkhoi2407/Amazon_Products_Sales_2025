@@ -6,8 +6,8 @@
 
 ## Website báo cáo trực tuyến
 
-- **Jupyter Book + MyST:** [Xem báo cáo trực tuyến](https://ndkhoi2407.github.io/Amazon_Products_Sales_2025/)
-- **GitHub Repository:** [Amazon Products Sales 2025](https://github.com/ndkhoi2407/Amazon_Products_Sales_2025)
+- **Jupyter Book + MyST:** (https://ndkhoi2407.github.io/Amazon_Products_Sales_2025/)
+- **GitHub Repository:** https://github.com/ndkhoi2407/Amazon_Products_Sales_2025
 
 Báo cáo gồm 13 trang, bao gồm giới thiệu, nguồn dữ liệu, khám phá dữ liệu, tiền xử lý, Q1-Q6, phương pháp nghiên cứu, giá trị thực tế và tổng kết.
 
