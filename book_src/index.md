@@ -39,7 +39,7 @@
 
 ### 3. Nguyễn Đăng Khôi – MSSV: 24127065
 
-**Phụ trách: Phân tích Q5–Q6 và Machine Learning**
+**Phụ trách: Phân tích Q5–Q6, Machine Learning và thiết kế slide thuyết trình (PowerPoint)**
 
 - **Q5:** Phân tích ảnh hưởng của các bản ghi sản phẩm lặp đến giá trung bình và kết quả thống kê.
 - **Q6:** Xây dựng mô hình dự đoán sản phẩm có coupon hay không từ các đặc trưng phù hợp.
@@ -48,8 +48,10 @@
 - Sử dụng cross-validation trên tập huấn luyện để lựa chọn mô hình.
 - Đánh giá kết quả, phân tích dự đoán sai và mức độ quan trọng của đặc trưng.
 - Hỗ trợ kiểm tra khả năng chạy lại dự án trong môi trường chung.
+- Thiết kế slide thuyết trình bằng Microsoft PowerPoint.
+- Tổng hợp nội dung, biểu đồ và kết quả nghiên cứu để hoàn thiện bài thuyết trình.
 
-**Sản phẩm bàn giao:** `src/q5_duplicates.py`, `src/q6_ml.py`, notebook Q5–Q6 và kết quả đánh giá mô hình.
+**Sản phẩm bàn giao:** `src/q5_duplicates.py`, `src/q6_ml.py`, notebook Q5–Q6, kết quả đánh giá mô hình và slide thuyết trình PowerPoint (`team_slides.pptx`, `slides.pdf`).
 
 ### Phối hợp chung
 
